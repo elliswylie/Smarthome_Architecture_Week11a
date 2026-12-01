@@ -57,6 +57,7 @@ namespace SmartHomeController
             return -1;
         }
 
+
         public bool RemoveDevice(int deviceID)
         {
             int index = GetRecordIndex(deviceID);
